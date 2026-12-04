@@ -1,0 +1,53 @@
+html,
+body {
+  width: 463px;
+  margin: 0;
+  overflow: hidden;
+  background: #fff;
+}
+
+#keyPad {
+  max-width: 100%;
+}
+
+.calc_close {
+  z-index: 2;
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  background: #dc2626 !important;
+}
+
+.calc_close::after {
+  display: block;
+  color: #fff;
+  content: "×";
+  font-size: 20px;
+  line-height: 20px;
+}
+
+#keyPad_Help,
+#keyPad_Helpback {
+  width: 44px;
+  background: transparent !important;
+  color: #fff;
+}
+
+#keyPad_Help::after {
+  content: "Help";
+}
+
+#keyPad_Helpback::after {
+  content: "Back";
+}
+
+.calc_min {
+  width: 18px;
+  background: transparent !important;
+}
+
+.calc_min::after {
+  color: #fff;
+  content: "−";
+  font-size: 15px;
+}
